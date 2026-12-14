@@ -5,6 +5,8 @@
 
 An experimental Colab toolkit for geoscientists to explore natural-language-driven landslide segmentation without task-specific training or a local GPU. This is an open-source utility and demonstration, not a research paper or a validated operational mapping system.
 
+The aim of this experiment is not to develop a state-of-the-art landslide segmentation model, but to explore a more fundamental question: **To what extent can general-purpose multimodal foundation models visually understand geohazards without task-specific landslide training?**
+
 ![Three example images and segmentation comparisons](results/visual_baseline_comparison.png)
 
 *HR-GLDD imagery and reference masks: Meena et al. (2022), CC BY 4.0; adapted by GeoHazard-Vision. Predictions from the recorded second API run.*
