@@ -1,0 +1,4 @@
+# Data and attribution
+The HR-GLDD test arrays and reference masks are distributed by Meena, Nava, Bhuyan, Puliero, Soares, Dias, Floris and Catani (2022), [HR-GLDD: A globally distributed high resolution landslide dataset](https://doi.org/10.5281/zenodo.7189381), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See also the [2023 ESSD paper](https://doi.org/10.5194/essd-15-3283-2023).
+
+The example figures contain cropped dataset imagery and references, adapted through channel selection, intensity stretching, resizing and annotation, together with generated masks. Attribution and the dataset license apply to the dataset-derived components; the software MIT license does not relicense the data or the Gemini model. No original test arrays or custom user images are bundled. Respect the applicable model service terms and third-party imagery rights.

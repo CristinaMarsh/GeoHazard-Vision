@@ -1,0 +1,8 @@
+.env
+.env.*
+*.key
+*.npy
+.ipynb_checkpoints/
+__pycache__/
+geohazard_vision/
+custom_outputs/

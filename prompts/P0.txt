@@ -1,0 +1,6 @@
+Segment all visible landslides in this satellite image.
+Use pure white for landslide regions and pure black for all remaining pixels.
+Preserve the spatial alignment of the original image.
+Return only the binary segmentation mask.
+No text, outlines, shading or original imagery.
+If no landslide is visible, return an all-black mask.

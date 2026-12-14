@@ -1,0 +1,8 @@
+Segment all visible landslides in the satellite image.
+Use only observable evidence in the input image.
+Preserve the original positions, shapes and boundaries.
+Do not infer invisible geological structures.
+Do not add, extend or refine features beyond the spatial resolution of the original image.
+Exclude uncertain regions.
+Return only a binary mask: white for landslides, black for background.
+If no landslide is visible, return an all-black mask.
