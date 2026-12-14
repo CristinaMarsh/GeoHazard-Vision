@@ -38,7 +38,21 @@ The recorded CSVs preserve both API runs. Only the second-run comparison figures
 ## Experiment 02: Beijing 2023 rapid disaster impact assessment
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CristinaMarsh/GeoHazard-Vision/blob/main/Beijing-2023-Rapid-Response.ipynb)
 
-An exploratory retrospective replay of the July 2023 extreme rainfall event, comparing post-event-only and paired Sentinel-2 observations using the same Gemini adapter. Optional reference evaluation uses the [RLBJ inventory](https://doi.org/10.1038/s41597-024-03901-0). The notebook is an unexecuted prototype; candidate exposure is not verified damage or economic loss. High-resolution authorized imagery is needed for detailed infrastructure assessment.
+An exploratory retrospective replay of the July 2023 extreme rainfall event, comparing post-event-only and paired Sentinel-2 observations using the same Gemini adapter. Optional reference evaluation uses the [RLBJ inventory](https://doi.org/10.1038/s41597-024-03901-0). The notebook now includes language-conditioned P0–P3 experiments: landslide candidates, general surface disturbance, multi-hazard candidates, and potential infrastructure impact. The updated notebook has not been rerun end-to-end.
+
+**Preliminary exploratory run:** Sentinel-2, 10 m; pre-event 2023-07-16 and post-event 2023-08-15; one western Beijing tile. Values are transcribed from the recorded Colab console output, not recomputed from raw masks.
+
+| Prompt | Candidate class | Predicted area (m²) |
+|---|---|---:|
+| P0 (paired) | Landslide | 46,500 |
+| P1 | General surface disturbance | 264,700 |
+| P2 | Landslide | 14,200 |
+| P2 | Channel disturbance | 90,000 |
+| P2 | Sediment deposition | 123,700 |
+| P2 | Uncertain disturbance | 7,600 |
+| P3 | Infrastructure impact | Pending |
+
+P2 total: 235,500 m²; API inference: 56.14 s (one call); 288 valid pixels had unmatched colors. The masks have not been independently validated. Candidate classes are hypotheses, not confirmed physical processes or economic loss. The 15 August image was acquired 13 days after 2 August; API latency is not end-to-end disaster response time. High-resolution authorized imagery and independent asset data are needed for detailed infrastructure assessment.
 
 ## Limitations
 - The test split had no all-background masks; negative-sample performance has not yet been evaluated.
