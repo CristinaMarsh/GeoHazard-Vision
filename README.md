@@ -56,8 +56,26 @@ P3 was executed. Its displayed mask follows transport corridors and adjacent bui
 
 P2 total: 235,500 m²; API inference: 56.14 s (one call); 288 valid pixels had unmatched colors. The masks have not been independently validated. Candidate classes are hypotheses, not confirmed physical processes or economic loss. The 15 August image was acquired 13 days after 2 August; API latency is not end-to-end disaster response time. High-resolution authorized imagery and independent asset data are needed for detailed infrastructure assessment.
 
+## Experiment 03: Terrain-assisted landslide mapping
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CristinaMarsh/GeoHazard-Vision/blob/main/Terrain-Assisted-Landslide-Mapping.ipynb)
+
+A practical, training-free candidate-screening workflow comparing optical imagery alone with optical imagery plus co-registered relative elevation. It includes HDF5 download validation, opt-in paid inference, a request cap, response caching, PNG mask export, visual inspection, and an optional custom square-tile workflow. The cleaned notebook has not been rerun end-to-end.
+
+Four illustrative paired cases from the public [Landslide4Sense](https://huggingface.co/datasets/ibm-nasa-geospatial/Landslide4sense) training split were completed in the original exploratory session. The recorded results below are transcribed, not newly generated.
+
+| Patch | RGB only | RGB + DEM | Metric |
+|---|---:|---:|---|
+| 3224 | 0.0000 | 0.6078 | IoU |
+| 2809 | 0.3397 | 0.3216 | IoU |
+| 3083 | 0.5523 | 0.5540 | IoU |
+| 3199 (negative) | 14.36% | 0.00% | False-positive area |
+
+Relative elevation recovered a missed narrow landslide candidate in one example and suppressed false positives in one negative example, but provided little or negative benefit in the other positive cases. These are single-run, selected examples, not evidence of general accuracy or operational readiness. The original session was interrupted by API errors; missing outcomes are not imputed. Negative-sample evidence is limited to one paired case. Absolute elevations, reliable spatial registration of generated masks, and independent validation are not established.
+
+The purpose is to provide accessible screening workflows that may assist geoscientists and disaster-response researchers, with independent verification and human review.
+
 ## Limitations
-- The test split had no all-background masks; negative-sample performance has not yet been evaluated.
+- The E01 HR-GLDD test split had no all-background masks. E03 includes one paired negative example, insufficient to establish general negative-sample performance.
 - The model may miss deposits, confuse bright surfaces with landslides, or introduce plausible but inaccurate geometry. Resizing masks does not guarantee spatial registration.
 - RGB channel ordering has not been independently verified; the demonstration uses channels 0, 1, 2 with per-band percentile stretching.
 - Custom upload code is provided but was interrupted before completing a real custom-image inference in the source notebook. The cleaned release has not been executed end-to-end against the paid API.
