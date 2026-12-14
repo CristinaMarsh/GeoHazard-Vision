@@ -50,7 +50,9 @@ An exploratory retrospective replay of the July 2023 extreme rainfall event, com
 | P2 | Channel disturbance | 90,000 |
 | P2 | Sediment deposition | 123,700 |
 | P2 | Uncertain disturbance | 7,600 |
-| P3 | Infrastructure impact | Pending |
+| P3 | Potential infrastructure impact | Not reported |
+
+P3 was executed. Its displayed mask follows transport corridors and adjacent built-up areas, including some pre-existing infrastructure without clear visible damage. The result is a qualitative candidate screening demonstration; area and API latency were not provided.
 
 P2 total: 235,500 m²; API inference: 56.14 s (one call); 288 valid pixels had unmatched colors. The masks have not been independently validated. Candidate classes are hypotheses, not confirmed physical processes or economic loss. The 15 August image was acquired 13 days after 2 August; API latency is not end-to-end disaster response time. High-resolution authorized imagery and independent asset data are needed for detailed infrastructure assessment.
 
