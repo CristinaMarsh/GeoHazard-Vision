@@ -1,6 +1,8 @@
 # GeoHazard-Vision
 **Training-free landslide mapping with Gemini**
 
+[Interactive Presentation](https://cristinamarsh.github.io/GeoHazard-Vision/slides/) · [Slide source](slides/index.html)
+
 > This is an independent personal-interest project, developed out of curiosity and shared with the geoscience community. It is not an institutional or commercial project, and does not represent the views of any employer or affiliated organization. It is provided for experimentation and learning, not operational hazard assessment.
 
 An experimental Colab toolkit for geoscientists to explore natural-language-driven landslide segmentation without task-specific training or a local GPU. This is an open-source utility and demonstration, not a research paper or a validated operational mapping system.
