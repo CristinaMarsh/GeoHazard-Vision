@@ -35,6 +35,11 @@ The simple P0 instruction performed best on these examples. Otsu is a global gra
 
 The recorded CSVs preserve both API runs. Only the second-run comparison figures are retained; the first-run raw masks were overwritten in the original session. The saved notebook outputs were used to recover these tables and figures, not new API calls.
 
+## Experiment 02: Beijing 2023 rapid disaster impact assessment
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CristinaMarsh/GeoHazard-Vision/blob/main/Beijing-2023-Rapid-Response.ipynb)
+
+An exploratory retrospective replay of the July 2023 extreme rainfall event, comparing post-event-only and paired Sentinel-2 observations using the same Gemini adapter. Optional reference evaluation uses the [RLBJ inventory](https://doi.org/10.1038/s41597-024-03901-0). The notebook is an unexecuted prototype; candidate exposure is not verified damage or economic loss. High-resolution authorized imagery is needed for detailed infrastructure assessment.
+
 ## Limitations
 - The test split had no all-background masks; negative-sample performance has not yet been evaluated.
 - The model may miss deposits, confuse bright surfaces with landslides, or introduce plausible but inaccurate geometry. Resizing masks does not guarantee spatial registration.
